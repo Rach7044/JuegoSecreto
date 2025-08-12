@@ -13,7 +13,7 @@ function verificarIntento(){
     let numeroDeUsuario=parseInt(document.getElementById("valorUsuario").value);
 
     if (numeroDeUsuario===numeroSecreto) {     //Tipo de dato Booleano, es decir, verdadero o falso.
-        asignarTextoElemento("p",`Acertaste el número en ${intentos} ${intentos==1 ? "vez":"veces"}`)
+        asignarTextoElemento("p",`Yeii, sos mu inteligente. Acertaste el número en ${intentos} ${intentos==1 ? "vez":"veces"}`)
         document.getElementById("reiniciar").removeAttribute("disabled")
     } else {
         if (numeroDeUsuario>numeroSecreto){
@@ -52,7 +52,7 @@ function generarNumeroSecreto() {
 }
 
 function condicionesIniciales(){
-    asignarTextoElemento("h1","Juego del número secreto!"); //Es para llamar a la función
+    asignarTextoElemento("h1","Buenas, niña Bonita, jejej"); //Es para llamar a la función
     asignarTextoElemento("p",`Indica un número del 1 al ${numeroMaximo}`); //Es para llamar a la función
     //Generar número aleatorio
     numeroSecreto=generarNumeroSecreto();
@@ -77,4 +77,5 @@ condicionesIniciales();
     listaCompras.push("manzana") - Sirve para agregar un elemnto al final
     listaCompras[3] - Para obtener el valor dentro del índice 
     listaCompras.length - Obtener la cantidad de elementos en una lista
+
     numerosSorteados[numerosSorteados.length-1]*/
